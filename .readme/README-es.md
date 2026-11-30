@@ -224,6 +224,12 @@ Las capacidades ya publicadas y los planes futuros se mantienen en Roadmap.md co
 
 ******
 
+#### v4.0.4
+
+###### 2026/12/01
+
+* `Corrección` Cuando la apariencia del complemento no coincidía con la del sistema (por ejemplo, un sistema claro con el complemento siguiendo un AutoJs6 oscuro), un arranque en frío mostraba primero el modo y el idioma del sistema y luego saltaba a los del complemento. Ahora el complemento recuerda el último idioma, modo y color de tema de AutoJs6, así que la primera pantalla de un arranque en frío ya los usa; en Android 12 y posteriores además comunica su apariencia al sistema, así que desde el segundo inicio después de instalarlo la pantalla de inicio también la usa desde el principio (en Android 11 y anteriores la pantalla de inicio sigue al sistema)
+
 #### v4.0.3
 
 ###### 2026/11/19
@@ -238,12 +244,6 @@ Las capacidades ya publicadas y los planes futuros se mantienen en Roadmap.md co
 ###### 2026/11/07
 
 * `Mejora` Cuando el administrador de archivos de AutoJs6 ofrece opciones con el mismo nombre para una selección múltiple, las de este plugin llevan la indicación "3-Amber Player", con el mismo nombre que en el Centro de plugins (requiere AutoJs6 6.8.1 o posterior)
-
-#### v4.0.1
-
-###### 2026/11/04
-
-* `Mejora` Los iconos de información de la aplicación de Android comparten las imágenes y los fondos claros y oscuros de Icon Studio, conservando las imágenes transparentes del centro de plugins y las opciones del lanzador
 
 ##### Historial completo
 

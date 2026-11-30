@@ -224,6 +224,12 @@ Shipped capabilities and upcoming plans are maintained as a checkable list in Ro
 
 ******
 
+#### v4.0.4
+
+###### 2026/12/01
+
+* `Fix` When the plugin appearance differs from the system (for example a light system with the plugin following a dark AutoJs6), a cold start first showed the system's night mode and language and then jumped to the plugin's. The plugin now remembers the last AutoJs6 language, night mode and theme color, so the first screen of a cold start already uses them; on Android 12 and later it also tells the system its appearance, so from the second start after installation the splash screen uses it right away too (on Android 11 and earlier the splash screen still follows the system)
+
 #### v4.0.3
 
 ###### 2026/11/19
@@ -238,12 +244,6 @@ Shipped capabilities and upcoming plans are maintained as a checkable list in Ro
 ###### 2026/11/07
 
 * `Improvement` When the AutoJs6 file manager offers options of the same name for a multiple selection, the options of this plugin are marked "3-Amber Player", named as in the Plugin Center (requires AutoJs6 6.8.1 or later)
-
-#### v4.0.1
-
-###### 2026/11/04
-
-* `Improvement` Android App info icons share Icon Studio artwork and light/dark backgrounds while preserving transparent Plugin Center artwork and existing launcher choices
 
 ##### Full history
 
