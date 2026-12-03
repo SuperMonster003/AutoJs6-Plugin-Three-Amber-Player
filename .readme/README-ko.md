@@ -214,7 +214,7 @@ required host build: 5276
 
 ******
 
-완성된 기능과 앞으로의 계획은 체크 가능한 목록 형태로 Roadmap.md에서 관리됩니다. 체크되지 않은 항목은 계획 의도를 나타낼 뿐, 현재 버전이 갖춘 기능을 의미하지 않습니다.
+완성된 기능과 계획은 체크 가능한 목록 형태로 Roadmap.md에 기록되어 있습니다. 체크되지 않은 항목은 구현되지 않았습니다.
 
 - [체크 가능한 Roadmap.md 열기](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/blob/master/Roadmap.md)
 

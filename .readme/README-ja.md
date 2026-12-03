@@ -214,7 +214,7 @@ required host build: 5276
 
 ******
 
-実装済みの機能と今後の計画は, チェック可能なリストとして Roadmap.md で管理しています. 未チェックの項目は計画上の意向を示すもので, 現在のバージョンが備えている機能ではありません.
+実装済みの機能と計画は, チェック可能なリストとして Roadmap.md に記録しています. 未チェックの項目は実装されていません.
 
 - [チェック可能な Roadmap.md を開く](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/blob/master/Roadmap.md)
 

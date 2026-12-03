@@ -214,7 +214,7 @@ La cooperación completa con el host requiere AutoJs6 6.8.0 (build 5276) o poste
 
 ******
 
-Las capacidades ya publicadas y los planes futuros se mantienen en Roadmap.md como una lista de casillas marcables. Los elementos sin marcar expresan una intención y no describen capacidades de la versión actual.
+Las capacidades ya publicadas y los planes se registran en Roadmap.md como una lista de casillas marcables. Los elementos sin marcar no se implementaron.
 
 - [Abrir el Roadmap.md con casillas marcables](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/blob/master/Roadmap.md)
 

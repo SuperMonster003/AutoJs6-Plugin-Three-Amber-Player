@@ -105,7 +105,7 @@
   "p_plugin_scope": "현재 구현은 explorer-action {{ protocol_version }}에 기반해 읽기 전용 기본 동작 `{{ explorer_action_id }}`와 선택 도구 모음 동작 `play-video-selection`을 등록하고, `video/*` 및 구버전용 23개 확장자로 동영상을 받습니다. 기본 동작은 같은 폴더 대기열과 자막을 위한 제한된 형제 읽기를 사용할 수 있지만, 선택 동작은 호스트 대상 1~128개를 순서대로 유지하며 형제 읽기를 켜지 않습니다. 호환 세션은 재생 진행률도 전달하고, 없는 선택 기능은 안전하게 대체됩니다. 오디오와 이미지는 별도 플러그인입니다.",
   "p_plugin_compat": "완전한 호스트 연동 기능에는 AutoJs6 {{ required_host_version }} (build {{ required_host_build }}) 이상 버전과 Explorer Action {{ protocol_version }} 지원이 필요합니다. 이후 플러그인 업데이트에서 이 요구 사항을 높이지 않습니다.",
   "h3_roadmap": "개발 로드맵",
-  "p_roadmap_status": "완성된 기능과 앞으로의 계획은 체크 가능한 목록 형태로 Roadmap.md에서 관리됩니다. 체크되지 않은 항목은 계획 의도를 나타낼 뿐, 현재 버전이 갖춘 기능을 의미하지 않습니다.",
+  "p_roadmap_status": "완성된 기능과 계획은 체크 가능한 목록 형태로 Roadmap.md에 기록되어 있습니다. 체크되지 않은 항목은 구현되지 않았습니다.",
   "text_open_roadmap": "체크 가능한 Roadmap.md 열기",
   "h3_release_history": "릴리스 기록",
   "h5_for_more_release_history": "전체 기록",

@@ -214,7 +214,7 @@ La coopération complète avec l'hôte nécessite AutoJs6 6.8.0 (build 5276) ou 
 
 ******
 
-Les capacités livrées et les projets à venir sont tenus à jour sous forme de liste à cocher dans Roadmap.md. Les éléments non cochés expriment une intention et ne décrivent pas les capacités de la version actuelle.
+Les capacités livrées et les projets sont consignés sous forme de liste à cocher dans Roadmap.md. Les éléments non cochés n'ont pas été implémentés.
 
 - [Ouvrir Roadmap.md et sa liste à cocher](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/blob/master/Roadmap.md)
 

@@ -105,7 +105,7 @@
   "p_plugin_scope": "The current implementation is based on explorer-action protocol {{ protocol_version }}: the plugin registers the read-only primary action `{{ explorer_action_id }}` and selection-toolbar action `play-video-selection`, accepts every video type the host recognizes via `video/*`, and keeps 23 exact extension matchers for older hosts. The primary action may use bounded sibling reading for same-folder queues and subtitle discovery; the selection action preserves 1-128 host targets and never enables sibling reading. Compatible sessions may also carry playback progress, while unavailable optional capabilities fall back safely. Audio playback and image viewing are separate plugin capabilities and are not part of this APK.",
   "p_plugin_compat": "Full host cooperation requires AutoJs6 {{ required_host_version }} (build {{ required_host_build }}) or later with Explorer Action {{ protocol_version }}; future plugin updates will not raise this requirement.",
   "h3_roadmap": "Roadmap",
-  "p_roadmap_status": "Shipped capabilities and upcoming plans are maintained as a checkable list in Roadmap.md. Unchecked items express intent and do not describe current version capabilities.",
+  "p_roadmap_status": "Shipped capabilities and plans are recorded as a checkable list in Roadmap.md. Unchecked items were not implemented.",
   "text_open_roadmap": "Open the checkable Roadmap.md",
   "h3_release_history": "Release History",
   "h5_for_more_release_history": "Full history",

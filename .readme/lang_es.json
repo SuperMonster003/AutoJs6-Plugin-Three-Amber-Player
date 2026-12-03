@@ -105,7 +105,7 @@
   "p_plugin_scope": "La implementación actual se basa en explorer-action {{ protocol_version }}: registra la acción principal de solo lectura `{{ explorer_action_id }}` y la acción de barra de selección `play-video-selection`, acepta los tipos reconocidos mediante `video/*` y conserva 23 extensiones exactas para hosts antiguos. La acción principal puede leer hermanos de forma limitada para la cola y subtítulos; la acción de selección conserva entre 1 y 128 objetivos del host y nunca habilita esa lectura. Las sesiones compatibles también pueden llevar progreso y toda capacidad opcional ausente retrocede de forma segura. Audio e imágenes son complementos independientes y no forman parte de este APK.",
   "p_plugin_compat": "La cooperación completa con el host requiere AutoJs6 {{ required_host_version }} (build {{ required_host_build }}) o posterior con Explorer Action {{ protocol_version }}; las próximas actualizaciones del complemento no elevarán este requisito.",
   "h3_roadmap": "Hoja de ruta",
-  "p_roadmap_status": "Las capacidades ya publicadas y los planes futuros se mantienen en Roadmap.md como una lista de casillas marcables. Los elementos sin marcar expresan una intención y no describen capacidades de la versión actual.",
+  "p_roadmap_status": "Las capacidades ya publicadas y los planes se registran en Roadmap.md como una lista de casillas marcables. Los elementos sin marcar no se implementaron.",
   "text_open_roadmap": "Abrir el Roadmap.md con casillas marcables",
   "h3_release_history": "Historial de versiones",
   "h5_for_more_release_history": "Historial completo",

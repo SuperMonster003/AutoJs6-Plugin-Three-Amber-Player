@@ -214,7 +214,7 @@ Full host cooperation requires AutoJs6 6.8.0 (build 5276) or later with Explorer
 
 ******
 
-Shipped capabilities and upcoming plans are maintained as a checkable list in Roadmap.md. Unchecked items express intent and do not describe current version capabilities.
+Shipped capabilities and plans are recorded as a checkable list in Roadmap.md. Unchecked items were not implemented.
 
 - [Open the checkable Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/blob/master/Roadmap.md)
 

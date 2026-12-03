@@ -214,7 +214,7 @@ required host build: 5276
 
 ******
 
-已完成能力與後續計劃以可勾選清單維護於 Roadmap.md. 未勾選條目表示規劃意向, 不代表目前版本已具備的能力.
+已完成能力與規劃以可勾選清單記錄於 Roadmap.md. 未勾選的條目沒有實施.
 
 - [查看可勾選的 Roadmap.md](https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player/blob/master/Roadmap.md)
 

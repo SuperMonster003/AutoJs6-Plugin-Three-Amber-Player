@@ -105,7 +105,7 @@
   "p_plugin_scope": "当前实现基于 explorer-action 协议 {{ protocol_version }}: 注册只读主动作 `{{ explorer_action_id }}` 与选择工具栏动作 `play-video-selection`, 通过 `video/*` 及面向旧宿主的 23 种精确扩展名接收视频. 主动作可使用有界同级读取构建同目录队列和发现字幕; 选择动作严格保留宿主给出的 1 至 128 个目标且永不启用同级读取. 兼容会话还可携带播放进度, 缺少任何可选能力时均安全降级. 音频与图像仍是独立插件, 不在本 APK 中.",
   "p_plugin_compat": "完整宿主协同能力需要 AutoJs6 {{ required_host_version }} (build {{ required_host_build }}) 或更高版本及 Explorer Action {{ protocol_version }}; 后续插件更新不会提高此要求.",
   "h3_roadmap": "开发路线图",
-  "p_roadmap_status": "已完成能力与后续计划以可勾选清单维护在 Roadmap.md 中. 未勾选条目表示规划意向, 不代表当前版本已具备的能力.",
+  "p_roadmap_status": "已完成能力与规划以可勾选清单记录在 Roadmap.md 中. 未勾选的条目没有实施.",
   "text_open_roadmap": "查看可勾选的 Roadmap.md",
   "h3_release_history": "版本记录",
   "h5_for_more_release_history": "完整记录",

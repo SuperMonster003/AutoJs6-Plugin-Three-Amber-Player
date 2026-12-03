@@ -105,7 +105,7 @@
   "p_plugin_scope": "実装は explorer-action {{ protocol_version }} に基づき, 読み取り専用の主要アクション `{{ explorer_action_id }}` と選択ツールバーアクション `play-video-selection` を登録し, `video/*` と旧ホスト向け 23 拡張子で動画を受け入れます. 主要アクションは同一フォルダーキューと字幕用の有界な同階層読み取りを利用できますが, 選択アクションはホストの 1-128 対象を順序どおり保持し同階層読み取りを有効にしません. 対応セッションは再生進捗も運べ, 未対応の任意機能は安全にフォールバックします. 音声と画像は別プラグインです.",
   "p_plugin_compat": "ホストとの完全な連携には AutoJs6 {{ required_host_version }} (build {{ required_host_build }}) 以降と Explorer Action {{ protocol_version }} が必要です; 今後のプラグイン更新でこの要件を引き上げることはありません.",
   "h3_roadmap": "ロードマップ",
-  "p_roadmap_status": "実装済みの機能と今後の計画は, チェック可能なリストとして Roadmap.md で管理しています. 未チェックの項目は計画上の意向を示すもので, 現在のバージョンが備えている機能ではありません.",
+  "p_roadmap_status": "実装済みの機能と計画は, チェック可能なリストとして Roadmap.md に記録しています. 未チェックの項目は実装されていません.",
   "text_open_roadmap": "チェック可能な Roadmap.md を開く",
   "h3_release_history": "リリース履歴",
   "h5_for_more_release_history": "完全な履歴",
