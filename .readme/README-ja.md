@@ -290,7 +290,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - AndroidX Media3 ExoPlayer (再生エンジン): https://developer.android.com/media/media3/exoplayer
 - Android の安全なファイル共有: https://developer.android.com/training/secure-file-sharing
 

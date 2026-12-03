@@ -4,7 +4,7 @@
   "repo_url": "https://github.com/SuperMonster003/AutoJs6-Plugin-Three-Amber-Player",
   "license_url": "{{ repo_url }}/blob/master/LICENSE",
   "repo_slug": "SuperMonster003/AutoJs6-Plugin-Three-Amber-Player",
-  "docs_autojs6_url": "https://docs.autojs6.com",
+  "docs_autojs6_url": "https://supermonster003.github.io/AutoJs6-Documentation",
   "media3_url": "https://developer.android.com/media/media3/exoplayer",
   "android_secure_files_url": "https://developer.android.com/training/secure-file-sharing",
   "host_package": "org.autojs.autojs6",

@@ -290,7 +290,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - AndroidX Media3 ExoPlayer (محرك التشغيل): https://developer.android.com/media/media3/exoplayer
 - مشاركة الملفات الآمنة في Android: https://developer.android.com/training/secure-file-sharing
 

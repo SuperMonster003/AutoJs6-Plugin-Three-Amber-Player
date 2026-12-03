@@ -290,7 +290,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 문서: https://docs.autojs6.com
+- AutoJs6 문서: https://supermonster003.github.io/AutoJs6-Documentation
 - AndroidX Media3 ExoPlayer (재생 엔진): https://developer.android.com/media/media3/exoplayer
 - Android 보안 파일 공유: https://developer.android.com/training/secure-file-sharing
 

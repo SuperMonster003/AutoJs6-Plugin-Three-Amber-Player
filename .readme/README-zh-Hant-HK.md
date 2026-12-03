@@ -290,7 +290,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 文件: https://docs.autojs6.com
+- AutoJs6 文件: https://supermonster003.github.io/AutoJs6-Documentation
 - AndroidX Media3 ExoPlayer (播放引擎): https://developer.android.com/media/media3/exoplayer
 - Android 安全檔案分享: https://developer.android.com/training/secure-file-sharing
 
